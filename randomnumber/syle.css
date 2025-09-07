@@ -1,0 +1,21 @@
+button{
+    color: rgb(231, 23, 23);
+    font-size: 3em;
+    padding: 25px 100px;
+    margin: 300px;
+background-color: rgb(219, 222, 224);
+font-weight: bold;
+text-shadow: 2px 2px 0 #000,
+4px 4px 0 #555;
+border-radius: 8px;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    border-radius: 5px;
+color: aliceblue;
+background-color: #000;
+}
+label{
+    font-size: 3em;
+}
